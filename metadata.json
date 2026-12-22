@@ -1,0 +1,11 @@
+{
+  "name": "Remix Soren Lindholm — Product Designer \u0026 Frontend Engineer",
+  "description": "Minimalist personal portfolio of Soren Lindholm, a Zurich-based product designer and frontend engineer showcasing filterable case studies, career timeline, skills, and inquiries.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
